@@ -1,0 +1,13 @@
+{
+  "name": "basic-memory-sync",
+  "version": "0.4.0",
+  "description": "Local Basic Memory MCP server on a notes repo kept in sync with its git remote (pull at session start, commit and push after each turn).",
+  "author": { "name": "Antonin Portelli" },
+  "mcpServers": {
+    "basic-memory": {
+      "type": "stdio",
+      "command": "bash",
+      "args": ["${CLAUDE_PLUGIN_ROOT}/bin/bm-mcp.sh"]
+    }
+  }
+}

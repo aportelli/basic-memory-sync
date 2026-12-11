@@ -1,0 +1,11 @@
+{
+  "name": "basic-memory-sync",
+  "owner": { "name": "Antonin Portelli" },
+  "plugins": [
+    {
+      "name": "basic-memory-sync",
+      "source": "./",
+      "description": "Local Basic Memory MCP server on a notes repo kept in sync with its git remote."
+    }
+  ]
+}
