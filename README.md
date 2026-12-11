@@ -3,7 +3,7 @@
 Claude Code plugin: a local Basic Memory MCP server (`uvx basic-memory mcp`) on a
 notes repo synced with its git remote. It does the same thing locally and in cloud sessions:
 
-- MCP server `basic-memory`: `bin/bm-mcp.sh` clones the repo if it is missing, then starts
+- MCP server `basic-memory`: `scripts/bm-mcp.sh` clones the repo if it is missing, then starts
   basic-memory (Python 3.13, basic-memory >= 1.1) with `BASIC_MEMORY_HOME` set. When
   `MEMORY_REMOTE` is set and the vault is not a clone yet, the server does not start: notes
   written there could not be synced. Reconnect it with `/mcp` once the clone is there.

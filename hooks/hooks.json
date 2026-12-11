@@ -5,7 +5,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "bash \"${CLAUDE_PLUGIN_ROOT}/bin/memory-sync.sh\" pull",
+            "command": "bash \"${CLAUDE_PLUGIN_ROOT}/scripts/memory-sync.sh\" pull",
             "timeout": 120
           }
         ]
@@ -16,7 +16,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "bash \"${CLAUDE_PLUGIN_ROOT}/bin/memory-sync.sh\" push",
+            "command": "bash \"${CLAUDE_PLUGIN_ROOT}/scripts/memory-sync.sh\" push",
             "timeout": 120
           }
         ]
