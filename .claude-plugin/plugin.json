@@ -3,6 +3,7 @@
   "version": "0.4.0",
   "description": "Local Basic Memory MCP server on a notes repo kept in sync with its git remote (pull at session start, commit and push after each turn).",
   "author": { "name": "Antonin Portelli" },
+  "license": "MIT",
   "mcpServers": {
     "basic-memory": {
       "type": "stdio",

@@ -1,6 +1,7 @@
 {
   "name": "basic-memory-sync",
   "owner": { "name": "Antonin Portelli" },
+  "description": "Basic Memory MCP server synced with a git remote, for local and cloud Claude Code sessions.",
   "plugins": [
     {
       "name": "basic-memory-sync",
